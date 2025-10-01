@@ -1,0 +1,1 @@
+Básicamente para convertir el formato horario común a minutos transcurridos desde medianoche porque a Microsoft le da flojera poner un control tipo timepicker para especificar estos parámetros en la configuración de Intune (y un montón de sus productos en realidad).
